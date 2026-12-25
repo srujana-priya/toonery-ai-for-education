@@ -1,0 +1,27 @@
+.assessment-page,.results-page,.assessment-history{display:grid;gap:18px}
+.assessment-header,.assessment-prepare,.question-card,.score-summary,.question-result{padding:clamp(18px,4vw,28px);background:#fff;border:1px solid #e3e8f1;border-radius:16px;box-shadow:0 10px 28px #24385a08}
+.assessment-header h1,.score-summary h1{margin:.3rem 0 .6rem}
+.assessment-header p:not(.eyebrow),.assessment-prepare p,.question-result p{color:#556681;line-height:1.65}
+.assessment-prepare{display:grid;gap:12px}
+.assessment-progress{display:grid;gap:9px}
+.assessment-progress>div:first-child{display:flex;justify-content:space-between;color:#53627d;font-size:.9rem}
+.assessment-form{display:grid;gap:16px}
+.question-card h2,.question-result h2{font-size:1.12rem;line-height:1.5;margin:8px 0 16px}
+.answer-options{display:grid;gap:9px;padding:0;border:0;margin:0}
+.answer-options label{display:flex;align-items:flex-start;gap:10px;padding:12px;border:1px solid #dce3ef;border-radius:10px;cursor:pointer}
+.answer-options label:has(input:checked){border-color:#5273b9;background:#f1f5fd}
+.answer-options input{margin-top:4px;accent-color:#3157a4}
+.answer-text{display:grid;gap:8px;color:#566680}
+.answer-text textarea{width:100%;resize:vertical;padding:12px;border:1px solid #ccd5e4;border-radius:9px;min-height:72px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.score-summary{background:#edf3ff}
+.score-summary p:last-child{color:#556681;margin-bottom:0}
+.result-list{display:grid;gap:12px}
+.question-result.correct{border-left:5px solid #2f9c75}
+.question-result.incorrect{border-left:5px solid #ce554d}
+.result-feedback{font-weight:650}
+.result-actions{display:flex;gap:10px;flex-wrap:wrap}
+.attempt-history-copy{display:grid;gap:5px;flex:1}
+.attempt-history-copy small{color:#75829a}
+.lesson-actions{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:640px){.result-actions,.lesson-actions{width:100%}.result-actions>a,.lesson-actions>a{flex:1}.assessment-history .lesson-list li{flex-wrap:wrap}}

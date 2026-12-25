@@ -1,0 +1,6 @@
+.curriculum-personalization{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:18px;border:1px solid #dce5f3;border-radius:14px;background:#fff}
+.curriculum-personalization label{font-weight:700;color:#344766}
+.curriculum-personalization select{min-height:44px;padding:9px 12px;border:1px solid #ccd5e4;border-radius:9px;background:#fff;color:#243956}
+.curriculum-personalization [role="status"]{flex-basis:100%;margin:0;color:#596c8e}
+.curriculum-level-change{margin-top:8px;background:#f8faff}
+@media(max-width:640px){.curriculum-personalization{align-items:stretch;flex-direction:column}.curriculum-personalization button,.curriculum-personalization select{width:100%}}

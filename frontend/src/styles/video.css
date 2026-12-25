@@ -1,0 +1,2 @@
+/* Video-specific rules are kept separate so captions/player controls stay readable. */
+.player-card video{display:block;aspect-ratio:16/9;object-fit:contain}

@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "lesson_id": "LES_000001",
+      "level": 1,
+      "content_version": "global-lesson-content-v1",
+      "lesson_content": {
+        "topic": "Introduction to Data Structures",
+        "level": 1,
+        "title": "Introduction to Data Structures",
+        "objective": "Explain how data structures organize information so programs can use it effectively.",
+        "prerequisites": [],
+        "explanation": "A data structure is a way to organize and store information. Choosing a suitable structure helps a program find, add, or change information in a clear and efficient way.",
+        "concepts": [
+          {
+            "name": "Data Structure",
+            "description": "A defined way to organize and store data for use by a program.",
+            "difficulty": "FOUNDATIONAL",
+            "importance": 1.0
+          }
+        ],
+        "examples": [
+          "A contact list groups names and phone numbers so a program can look them up."
+        ],
+        "important_points": [
+          "Different structures support different ways to access and update data."
+        ],
+        "visual_requirements": [],
+        "assessment_points": []
+      }
+    }
+  ]
+}

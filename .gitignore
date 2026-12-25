@@ -1,0 +1,49 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Local databases and SQLite files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Generated runtime output
+generated/*
+!generated/.gitkeep
+
+# Temporary files and test artifacts
+.test_tmp/
+test-output/
+.wh-render-test-*/
+*.tmp
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
